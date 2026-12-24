@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bright_green">#008751</color>
+    <color name="bright_green_dark">#005C36</color>
+    <color name="bright_green_deep">#003B22</color>
+    <color name="bright_green_container">#D8F3E5</color>
+    <color name="bright_green_on_container">#002917</color>
+
+    <color name="bright_red">#D32F2F</color>
+    <color name="bright_red_container">#FDECEC</color>
+    <color name="bright_red_on_container">#5F0A0A</color>
+
+    <color name="bright_amber">#B45309</color>
+    <color name="bright_amber_container">#FEF3C7</color>
+    <color name="bright_amber_on_container">#451A03</color>
+
+    <color name="bright_teal">#0F766E</color>
+    <color name="bright_teal_container">#CCFBF1</color>
+
+    <color name="bright_surface">#F4F7F5</color>
+    <color name="bright_card">#FFFFFF</color>
+    <color name="bright_card_border">#DCE6E0</color>
+    <color name="bright_text_primary">#0F1F18</color>
+    <color name="bright_text_secondary">#465A51</color>
+    <color name="bright_divider">#E2EAE6</color>
+    <color name="white">#FFFFFF</color>
+    <color name="chip_neutral_bg">#E8F0EC</color>
+</resources>

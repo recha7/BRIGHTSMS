@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bright_surface">#0C1612</color>
+    <color name="bright_card">#15241D</color>
+    <color name="bright_card_border">#243A30</color>
+    <color name="bright_text_primary">#E8F3ED</color>
+    <color name="bright_text_secondary">#9FB8AC</color>
+    <color name="bright_divider">#1F332A</color>
+    <color name="chip_neutral_bg">#1E3229</color>
+    <color name="bright_green_container">#0A4A30</color>
+    <color name="bright_green_on_container">#C7F5DD</color>
+    <color name="bright_red_container">#5C1919</color>
+    <color name="bright_red_on_container">#FFD4D4</color>
+    <color name="bright_amber_container">#4E2A06</color>
+    <color name="bright_amber_on_container">#FDE68A</color>
+</resources>

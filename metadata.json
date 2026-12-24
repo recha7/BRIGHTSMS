@@ -1,0 +1,6 @@
+{
+  "name": "Bright SMS",
+  "description": "Offline-first contact management, consent tracking, saved lists, batches, and SMS campaign handoff for Bright Solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
